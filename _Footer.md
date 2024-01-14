@@ -1,0 +1,1 @@
+© [All Rights Reserved vitabletech.in](https://vitabletech.in/)
